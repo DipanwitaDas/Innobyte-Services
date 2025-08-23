@@ -1,0 +1,98 @@
+.main {
+  width: 320px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+}
+
+.main:hover {
+  transform: translateY(-5px);
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  /* overflow: hidden; */
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.icons {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.icon {
+  background: white;
+  border-radius: 50%;
+  padding: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: background 0.2s ease;
+}
+
+.icon:hover {
+  background: #f2f2f2;
+}
+
+.text {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.text h3 {
+  font-size: 25px;
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+}
+
+.text p {
+  font-size: 17px;
+  color: #666;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.price {
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.price span {
+  font-weight: 600;
+  color: #000;
+}
+
+.button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  background: #ff2e63;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.button:hover {
+  background: #e02655;
+}

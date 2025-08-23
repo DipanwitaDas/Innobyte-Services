@@ -13,7 +13,6 @@
   padding: 0 20px; 
 }
 
-/* Text styling */
 .text {
   margin-top: 70px;
   color: white; 
@@ -23,7 +22,7 @@
   font-size: 18px;
   font-weight: 400;
   margin-bottom: 20px;
-  color: #d1d5db; /* soft gray like in screenshot */
+  color: #d1d5db; 
 }
 
 .text h1 {
@@ -33,7 +32,7 @@
 }
 
 .text h1 span {
-  color: #ff2e63; /* highlight color */
+  color: #ff2e63; 
 }
 
 .button {

@@ -3,7 +3,7 @@ import styles from "./Hero.module.css"
 
 function Hero() {
   return (
-    <div className={styles.image}>
+    <div id='hero' className={styles.image}>
       <div className={styles.text}>
         <h5>Simple - Unique - Friendly</h5>
         <h1>

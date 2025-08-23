@@ -4,7 +4,7 @@ import about from "../../assets/out.jpg"
 
 function About() {
   return (
-    <div className={styles.main}>
+    <div id="about" className={styles.main}>
         <img src={about} alt="about image" className={styles.image}/>
         <div className={styles.text}>
             <h4>ABOUT US</h4>

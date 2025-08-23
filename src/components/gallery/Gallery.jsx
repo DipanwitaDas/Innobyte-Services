@@ -18,7 +18,7 @@ const images = [img, img1, img10, img3, img4, img5, img6, img7, img8, img9, img2
 function Gallery() {
   return (
     <>
-    <div className={styles.main}>
+    <div id="gallery" className={styles.main}>
         <h4>GALLERY</h4>
         <div className={styles.gallery}>
         {images.map((src, index) => (

@@ -6,7 +6,7 @@ import styles from './Rooms.module.css'
 
 export default function Rooms() {
   return (
-    <section className={styles.main}>
+    <section id='rooms' className={styles.main}>
       <div className={styles.heading}>
         <h4>OUR LIVING ROOM</h4>
         <h1>

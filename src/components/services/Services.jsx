@@ -8,7 +8,7 @@ import styles from "./Services.module.css"
 function Services() {
   return (
     <>
-    <div className={styles.main}>
+    <div id="services" className={styles.main}>
         <div className={styles.flower}>
             <div className={styles.image}>
                 <img src={image} alt="palash.webp" />

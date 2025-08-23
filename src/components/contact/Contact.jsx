@@ -3,7 +3,7 @@ import styles from "./Contact.module.css";
 
 function Contact() {
   return (
-    <div className={styles.contact}>
+    <div id="contact" className={styles.contact}>
       <div className={styles.info}>
         <h2>Contact Info</h2>
         <p><FaMapMarkerAlt /> Beside Barshal Water Tank, <br /> Manpur, Barhanti, <br /> West Bengal 723156</p>

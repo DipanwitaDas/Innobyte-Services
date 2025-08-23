@@ -5,6 +5,7 @@
   padding: 2rem;
   gap: 2rem;
   margin-top: 6rem;
+  flex-wrap: wrap;
 }
 
 .info {
@@ -14,6 +15,7 @@
   padding: 2rem;
   border-radius: 1rem;
   box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.2);
+  min-width: 280px;
 }
 
 .info h2 {
@@ -48,6 +50,7 @@
   padding: 2rem;
   border-radius: 1rem;
   box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.1);
+  min-width: 300px;
 }
 
 .form h2 {
@@ -100,4 +103,22 @@ button {
 
 button:hover {
   background: #c2185b;
+}
+
+@media (max-width: 900px) {
+  .contact {
+    flex-direction: column;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .row input {
+    width: 100%;
+  }
+
+  button {
+    align-self: center;
+  }
 }

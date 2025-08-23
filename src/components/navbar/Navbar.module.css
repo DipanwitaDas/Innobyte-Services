@@ -15,7 +15,7 @@
     left: 0;
     background: transparent;  
     z-index: 1000;
-    transition: background 0.4s ease, box-shadow 0.4s ease; /* smooth bg + shadow */
+    transition: background 0.4s ease, box-shadow 0.4s ease; 
 }
 
 .navbar::before {
@@ -35,7 +35,7 @@
     font-weight: bold;
     color: #f1f1f1;
     line-height: 1.2;
-    transition: color 0.4s ease; /* smooth text color */
+    transition: color 0.4s ease; 
 }
 
 .navLinks {
@@ -89,7 +89,9 @@
   color: #ff2e63;
 }
 
-
+.active {
+  color: #ff2e63;
+}
 
 @media (max-width: 768px) {
   .navLinks, .cta {
@@ -163,4 +165,13 @@
   z-index: 1100;
 }
 
+/* make active link pink */
+.navLinks li a.active {
+  color: #ff2e63 !important;
+  font-weight: 600;
+}
 
+.sidebar ul li a.active {
+  color: #ff2e63 !important;
+  font-weight: 600;
+}
